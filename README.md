@@ -71,7 +71,7 @@ I enjoy working with data, building practical AI-based projects, and learning te
 
 ## 🎯 Career Goal
 
-To start my career as a **Data Analyst / Data Scientist** and work on meaningful data-driven and AI-powered solutions.
+To start my career as a **AI Engineer, Data Analyst / Data Scientist** and work on meaningful data-driven and AI-powered solutions.
 
 ---
 
